@@ -1,0 +1,9 @@
+streamlit
+pandas
+Pillow
+openpyxl
+PyMuPDF
+anthropic
+google-generativeai
+reportlab
+python-dateutil
